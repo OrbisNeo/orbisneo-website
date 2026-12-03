@@ -14,7 +14,12 @@ interface Props {
 
 const { lang, path = Astro.url.pathname, altPath } = Astro.props;
 const copy = t(lang);
-const isActive = (href: string) => path === href;
+const isActive = (href: string) => {
+  if (path === href) return true;
+  // Home must stay exact. Other items stay active on their child pages.
+  if (href === "/" || href === "/welkom/") return false;
+  return path.startsWith(href);
+};
 ---
 
 <header class="site-header" data-site-header>
@@ -226,7 +231,7 @@ const isActive = (href: string) => path === href;
 
   .site-header__nav ul {
     display: flex;
-    gap: var(--space-6);
+    gap: clamp(1.25rem, 0.2rem + 1.8vw, 2rem);
     list-style: none;
     margin: 0;
     padding: 0;
