@@ -12,7 +12,6 @@ interface Props {
 const { lang } = Astro.props;
 const copy = t(lang);
 const privacy = routes.find((r) => r.en === "/privacy/")!;
-const news = routes.find((r) => r.en === "/news/")!;
 const year = new Date().getFullYear();
 
 const socials: Array<{ label: string; href: string }> = [
@@ -42,7 +41,6 @@ const email = "info@orbisneoconsulting.com";
         {navRoutes.map((r) => (
           <li><a href={r[lang]}>{copy.nav[r.navKey]}</a></li>
         ))}
-        <li><a href={news[lang]}>{lang === "en" ? "News" : "Nieuws"}</a></li>
         <li><a href={privacy[lang]}>{lang === "en" ? "Privacy" : "Privacybeleid"}</a></li>
         {socials.map((s) => (
           <li>

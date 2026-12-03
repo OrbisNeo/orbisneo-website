@@ -3,7 +3,7 @@ import type { Lang } from "./ui";
 export interface RoutePair {
   en: string;
   nl: string;
-  navKey?: "services" | "about" | "blog" | "contact";
+  navKey?: "services" | "about" | "blog" | "news" | "contact";
 }
 
 export const routes: RoutePair[] = [
@@ -11,7 +11,7 @@ export const routes: RoutePair[] = [
   { en: "/services/", nl: "/diensten/", navKey: "services" },
   { en: "/about/", nl: "/over/", navKey: "about" },
   { en: "/blog/", nl: "/blog/overzicht/", navKey: "blog" },
-  { en: "/news/", nl: "/nieuws/" },
+  { en: "/news/", nl: "/nieuws/", navKey: "news" },
   { en: "/contact/", nl: "/kennismaken/", navKey: "contact" },
   { en: "/contact/thanks/", nl: "/kennismaken/bedankt/" },
   { en: "/confirm/", nl: "/bevestig/" },
