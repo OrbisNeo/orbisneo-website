@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from "astro:content";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
+import EditionNext from "../../../components/EditionNext.astro";
 import { langOf } from "../../../i18n/utils";
 
 export async function getStaticPaths() {
@@ -22,12 +23,54 @@ const dateLabel = edition.data.date.toLocaleDateString("en-GB", {
   month: "long",
   year: "numeric",
 });
+
+// Structured data and share image. One static share image per language (public/og-news-en.png).
+const siteOrigin = Astro.site?.origin ?? "https://www.orbisneoconsulting.com";
+const abs = (path: string) => new URL(path, siteOrigin).toString();
+const isoDay = (d: Date) => d.toISOString().slice(0, 10);
+const selfPath = `/news/${edition.data.urlSlug}/`;
+const altPath = `/nieuws/${edition.data.urlSlug}/`;
+const ogImage = {
+  url: "/og-news-en.png",
+  width: 1200,
+  height: 630,
+  alt: "Orbis Neo News, weekly AI briefing for executives",
+};
+const jsonLd: Record<string, unknown>[] = [
+  {
+    "@type": "NewsArticle",
+    headline: edition.data.title,
+    description: edition.data.summary,
+    inLanguage: "en",
+    datePublished: isoDay(edition.data.date),
+    dateModified: isoDay(edition.data.date),
+    author: { "@id": abs("/#organization") },
+    publisher: { "@id": abs("/#organization") },
+    image: abs(ogImage.url),
+    mainEntityOfPage: abs(selfPath),
+    workTranslation: { "@id": abs(altPath) },
+    citation: edition.data.items.map((item) => ({ "@type": "CreativeWork", name: item.title, url: item.url })),
+  },
+  {
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: abs("/") },
+      { "@type": "ListItem", position: 2, name: "News", item: abs("/news/") },
+      { "@type": "ListItem", position: 3, name: edition.data.title, item: abs(selfPath) },
+    ],
+  },
+];
 ---
 
 <BaseLayout
   title={`${edition.data.title} | News ${edition.data.week}`}
   description={edition.data.summary}
   lang="en"
+  type="article"
+  publishedTime={isoDay(edition.data.date)}
+  modifiedTime={isoDay(edition.data.date)}
+  image={ogImage}
+  jsonLd={jsonLd}
   alternates={{
     en: `/news/${edition.data.urlSlug}/`,
     nl: `/nieuws/${edition.data.urlSlug}/`,
@@ -71,6 +114,8 @@ const dateLabel = edition.data.date.toLocaleDateString("en-GB", {
         </li>
       ))}
     </ol>
+
+    <EditionNext lang="en" />
 
     <footer class="edition__footer">
       <p>Curated by {edition.data.curatedBy}, the Orbis Neo assistant, and reviewed by Daniel Fokker.</p>

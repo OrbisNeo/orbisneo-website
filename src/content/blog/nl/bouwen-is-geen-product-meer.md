@@ -10,6 +10,8 @@ author: "Daniel Fokker"
 heroImage: "../../../assets/blog/bouwen-is-geen-product-meer-hero.jpg"
 heroAlt: "Close-up van een computerscherm met een opdrachtvenster: een ping krijgt geen antwoord en achter de cursor staat 'HELP ME...'."
 draft: false
+seo:
+  title: "Software sneller bouwen: wat koopt de klant? | Orbis Neo"
 ---
 
 Een programma namaken dat op het origineel lijkt, is iets anders dan een product leveren waarop klanten hun werk kunnen bouwen. Toch roepen de [recente berichten over met AI nagebouwde software](https://arstechnica.com/ai/2026/10/software-is-over-bold-ai-developer-takes-aim-at-adobe-with-open-source-clones/) een terechte vraag op. Als delen van het ontwikkelwerk minder tijd kosten, wat koopt de klant dan nog bij een softwaredienstverlener? Het antwoord raakt de prijs, maar ook de kennis en verantwoordelijkheid die je als leverancier biedt.

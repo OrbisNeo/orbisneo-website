@@ -9,6 +9,8 @@ author: "Daniel Fokker"
 draft: false
 heroImage: "../../../assets/blog/ai-controleert-ai-hero.jpg"
 heroAlt: "Robotarmen controleren elkaars werk op een productielijn, terwijl mensen toekijken naast een stopknop"
+seo:
+  title: "AI controleert AI: wie is dan verantwoordelijk? | Orbis Neo"
 ---
 
 Wie verantwoordelijk is voor werk, moet kunnen begrijpen wat er gebeurt en kunnen ingrijpen. Anders blijft er weinig meer over dan een handtekening. Die vraag houdt mij bezig nu AI steeds vaker ook het werk van AI controleert. Anthropic beschreef onlangs hoe het team achter Claude Code daarmee omgaat. Ik lees hun aanpak vooral als een organisatievraag: welke informatie en bevoegdheden hebben mensen nodig om verantwoordelijk te kunnen blijven?

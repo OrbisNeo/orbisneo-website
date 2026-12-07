@@ -9,6 +9,8 @@ category: "AI in organisaties"
 heroImage: "../../../assets/blog/is-ai-just-automation-hero.jpg"
 heroAlt: "Close-up of digital data analysis displayed on a computer monitor with blue tones."
 legacyUrl: "https://orbisneo.nl/nl/aigewoonautomatiseringmetnieuwlabel/"
+seo:
+  title: "AI of automatisering: wat vraagt het werk? | Orbis Neo"
 ---
 
 Ik hoor het steeds vaker in gesprekken met managers, product owners en architecten: "We willen iets met AI."

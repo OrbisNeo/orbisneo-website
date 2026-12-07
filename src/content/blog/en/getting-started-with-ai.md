@@ -9,6 +9,8 @@ category: "AI in organisations"
 heroImage: "../../../assets/blog/getting-started-with-ai-hero.jpeg"
 heroAlt: "Getting Started with AI?"
 legacyUrl: "https://orbisneo.nl/getting-started-with-ai/"
+seo:
+  title: "Getting started with AI: pick the problem first | Orbis Neo"
 ---
 
 Starting an AI trial is often easier than deciding what it should prove. Consider a team that spends a great deal of time handling customer enquiries. Is the aim to draft replies faster, reduce handovers or improve accuracy? Each objective calls for a different trial and a different measure of success.

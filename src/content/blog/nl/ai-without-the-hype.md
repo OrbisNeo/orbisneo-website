@@ -9,6 +9,8 @@ category: "AI in organisaties"
 heroImage: "../../../assets/blog/ai-without-the-hype-hero.jpg"
 heroAlt: "Close-up of a person reviewing charts and reports in an office setting."
 legacyUrl: "https://orbisneo.nl/nl/ai-zonder-hype/"
+seo:
+  title: "Zeven besluiten vóór de inzet van AI op het werk | Orbis Neo"
 ---
 
 Een AI-proef kan nuttige resultaten opleveren en toch vastlopen zodra het team ermee verder wil. Dan moet duidelijk zijn wie over uitbreiding beslist, welke gegevens gebruikt mogen worden en wie fouten beoordeelt. Die vragen beantwoord je het makkelijkst zolang de toepassing nog overzichtelijk is.
