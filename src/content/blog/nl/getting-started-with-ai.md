@@ -9,6 +9,8 @@ category: "AI in organisaties"
 heroImage: "../../../assets/blog/getting-started-with-ai-hero.jpeg"
 heroAlt: "Beginnen met AI?"
 legacyUrl: "https://orbisneo.nl/nl/beginnen_met_ai/"
+seo:
+  title: "Beginnen met AI: kies eerst werk dat beter moet | Orbis Neo"
 ---
 
 Je kunt snel een AI-proef beginnen. Lastiger is vooraf afspreken wat die proef moet aantonen. Neem een team dat veel tijd kwijt is aan klantvragen. Wil je sneller een antwoord opstellen, minder vragen hoeven doorsturen of fouten in de beantwoording verminderen? Elk doel vraagt om een andere proef en een andere manier van beoordelen.

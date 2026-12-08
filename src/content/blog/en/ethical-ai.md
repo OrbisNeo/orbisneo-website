@@ -9,6 +9,8 @@ category: "AI in organisations"
 heroImage: "../../../assets/blog/ethical-ai-hero.jpeg"
 heroAlt: "An unrecognisable person with binary code projected, symbolising cybersecurity and digital coding."
 legacyUrl: "https://orbisneo.nl/ethical-ai-from-sentiment-to-working-agreements/"
+seo:
+  title: "AI ethics: whose interests do your rules serve? | Orbis Neo"
 ---
 
 A faster assessment may benefit an organisation while putting the person being assessed at a disadvantage. Suppose an AI-generated summary of a job application omits relevant experience. You then want to know who would notice, whether the applicant can have the error corrected and whether someone returns to the original material before a decision is made.

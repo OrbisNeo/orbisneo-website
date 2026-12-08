@@ -9,6 +9,8 @@ category: "AI in organisaties"
 heroImage: "../../../assets/blog/ethical-ai-hero.jpeg"
 heroAlt: "An unrecognisable person with binary code projected, symbolising cybersecurity and digital coding."
 legacyUrl: "https://orbisneo.nl/nl/ethisch_ai/"
+seo:
+  title: "Ethische AI: welke afspraken beschermen mensen? | Orbis Neo"
 ---
 
 Een snellere beoordeling kan prettig zijn voor een organisatie en nadelig uitpakken voor degene die beoordeeld wordt. Denk aan een AI-samenvatting van een sollicitatie waarin relevante ervaring ontbreekt. Dan wil je weten wie dat opmerkt, of de sollicitant de fout kan laten herstellen en of iemand opnieuw naar het oorspronkelijke materiaal kijkt.

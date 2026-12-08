@@ -9,6 +9,8 @@ category: "AI in organisations"
 heroImage: "../../../assets/blog/is-ai-just-automation-hero.jpg"
 heroAlt: "Close-up of digital data analysis displayed on a computer monitor with blue tones."
 legacyUrl: "https://orbisneo.nl/is-ai-just-automation-with-a-new-label/"
+seo:
+  title: "AI or conventional automation: which fits? | Orbis Neo"
 ---
 
 I hear it more and more often in conversations with managers, product owners and architects: "We want something with AI."

@@ -9,6 +9,8 @@ category: "AI in organisations"
 heroImage: "../../../assets/blog/ai-without-the-hype-hero.jpg"
 heroAlt: "Close-up of a person reviewing charts and reports in an office setting."
 legacyUrl: "https://orbisneo.nl/ai-without-the-hype/"
+seo:
+  title: "Seven decisions before adding AI to a workflow | Orbis Neo"
 ---
 
 An AI trial can produce useful results and still stall when the team wants to put it into regular use. At that point it has to be clear who can approve the next step, what data is permitted and who deals with errors. Those questions are easiest to settle while the application is still manageable.

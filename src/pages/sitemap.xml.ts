@@ -61,6 +61,27 @@ export async function GET(_context: APIContext) {
     }
   }
 
+  // Week editions: published ones only (drafts stay out, also in preview builds). EN and NL are
+  // paired through translationKey, an edition that exists in one language only gets no alternates.
+  const editions = await getCollection("nieuws", (e) => !e.data.draft);
+  const editionsByKey = new Map<string, { en?: string; nl?: string; lastmod: string }>();
+  for (const e of editions) {
+    const lang = langOf(e);
+    const url = abs(`${lang === "en" ? "/news" : "/nieuws"}/${e.data.urlSlug}/`);
+    const existing = editionsByKey.get(e.data.translationKey) ?? { lastmod: e.data.date.toISOString().slice(0, 10) };
+    existing[lang] = url;
+    editionsByKey.set(e.data.translationKey, existing);
+  }
+  for (const pair of [...editionsByKey.values()].sort((a, b) => a.lastmod.localeCompare(b.lastmod))) {
+    if (pair.en && pair.nl) {
+      entries.push({ loc: pair.en, lastmod: pair.lastmod, alternates: { en: pair.en, nl: pair.nl } });
+      entries.push({ loc: pair.nl, lastmod: pair.lastmod, alternates: { en: pair.en, nl: pair.nl } });
+    } else {
+      const only = pair.en ?? pair.nl;
+      if (only) entries.push({ loc: only, lastmod: pair.lastmod });
+    }
+  }
+
   const xml =
     `<?xml version="1.0" encoding="UTF-8"?>\n` +
     `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n` +

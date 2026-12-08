@@ -43,6 +43,9 @@ const {
 const copy = t(lang);
 const alts: Alternates = alternates ?? alternatesFor(lang, Astro.url.pathname);
 const altPath = lang === "en" ? alts.nl : alts.en;
+// The blog feed per language: EN at /blog/feed.xml, NL at /blog/overzicht/feed.xml.
+const feedHref = new URL(lang === "en" ? "/blog/feed.xml" : "/blog/overzicht/feed.xml", Astro.site ?? "https://www.orbisneoconsulting.com").toString();
+const feedTitle = lang === "en" ? "Orbis Neo Blog (English)" : "Orbis Neo Blog (Nederlands)";
 ---
 
 <!doctype html>
@@ -65,6 +68,7 @@ const altPath = lang === "en" ? alts.nl : alts.en;
       modifiedTime={modifiedTime}
       jsonLd={jsonLd}
     />
+    <link rel="alternate" type="application/rss+xml" title={feedTitle} href={feedHref} />
     <Analytics />
   </head>
   <body>

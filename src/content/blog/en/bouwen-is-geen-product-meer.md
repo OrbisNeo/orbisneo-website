@@ -10,6 +10,8 @@ author: "Daniel Fokker"
 heroImage: "../../../assets/blog/bouwen-is-geen-product-meer-hero.jpg"
 heroAlt: "Close-up of a computer screen showing a command prompt: a ping gets no reply and the cursor sits after the words 'HELP ME...'."
 draft: false
+seo:
+  title: "Faster software builds: what do clients pay for? | Orbis Neo"
 ---
 
 Recreating the appearance of an application is a different task from delivering software that customers can rely on. [Recent reports about AI-built software replicas](https://arstechnica.com/ai/2026/10/software-is-over-bold-ai-developer-takes-aim-at-adobe-with-open-source-clones/) nevertheless raise a useful question for software service providers: if parts of development take less time, what should customers expect to pay for? The answer involves more than rates. It depends on the expertise and responsibility the supplier brings to the work.

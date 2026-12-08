@@ -1,0 +1,129 @@
+---
+import { getCollection } from "astro:content";
+import type { Lang } from "../i18n/ui";
+import { inLang } from "../i18n/utils";
+import BlogCard from "./BlogCard.astro";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+
+// Simple and deterministic: the two newest published blog articles in this language.
+const posts = inLang(await getCollection("blog", (p) => !p.data.draft), lang)
+  .sort((a, b) => +b.data.pubDate - +a.data.pubDate)
+  .slice(0, 2);
+
+const copy = lang === "en"
+  ? {
+      heading: "Discuss this edition",
+      body: "If an item in this edition raises a question for your leadership team or IT organisation, I am happy to talk it through. A first conversation takes fifteen minutes, with no obligation to proceed.",
+      cta: "Request an introductory call",
+      ctaHref: "/contact/",
+      blogHeading: "More on the blog",
+    }
+  : {
+      heading: "Deze editie bespreken",
+      body: "Roept een bericht in deze editie vragen op voor uw directie of IT-organisatie, dan bespreek ik die graag met u. Een eerste gesprek duurt vijftien minuten en is vrijblijvend.",
+      cta: "Vraag een kennismaking aan",
+      ctaHref: "/kennismaken/",
+      blogHeading: "Meer op de blog",
+    };
+---
+
+<aside class="edition-next" aria-labelledby="edition-next-heading">
+  <div class="edition-next__invite">
+    <h2 id="edition-next-heading">{copy.heading}</h2>
+    <p>{copy.body}</p>
+    <p>
+      <a
+        href={copy.ctaHref}
+        class="edition-next__cta"
+        data-umami-event="cta-intro-click"
+        data-umami-event-location="news-edition"
+        data-umami-event-lang={lang}
+      >{copy.cta} →</a>
+    </p>
+  </div>
+
+  {posts.length > 0 && (
+    <section class="edition-next__blog" aria-labelledby="edition-next-blog-heading">
+      <h2 id="edition-next-blog-heading" class="edition-next__blog-heading">{copy.blogHeading}</h2>
+      <div class="edition-next__grid">
+        {posts.map((post) => <BlogCard post={post} lang={lang} />)}
+      </div>
+    </section>
+  )}
+</aside>
+
+<style>
+  .edition-next {
+    margin-top: var(--space-9);
+    display: grid;
+    gap: var(--space-8);
+  }
+
+  .edition-next__invite {
+    background: var(--color-surface-warm);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-6);
+  }
+
+  .edition-next__invite h2 {
+    font-size: var(--fs-h3);
+    margin: 0 0 var(--space-3);
+  }
+
+  .edition-next__invite p {
+    color: var(--color-text-soft);
+    max-width: 60ch;
+    margin: 0 0 var(--space-4);
+  }
+
+  .edition-next__invite p:last-child {
+    margin-bottom: 0;
+  }
+
+  .edition-next__cta {
+    font-weight: 600;
+    color: var(--color-action);
+    text-decoration: none;
+  }
+
+  .edition-next__cta:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .edition-next__blog-heading {
+    font-size: var(--fs-h4);
+    margin: 0 0 var(--space-5);
+  }
+
+  .edition-next__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-5);
+  }
+
+  /* De kaarten staan in een smalle kolom: de titel mag daar kleiner dan in het blogoverzicht. */
+  .edition-next__grid :global(.blog-card__title) {
+    font-size: var(--fs-h4);
+  }
+
+  @media (max-width: 767.98px) {
+    .edition-next {
+      margin-top: var(--space-8);
+    }
+
+    .edition-next__invite {
+      padding: var(--space-5);
+    }
+
+    .edition-next__grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
