@@ -21,14 +21,14 @@ const cases = sortByOrder(inLang(all, "en"));
       <div class="about__intro">
         <h1>About Daniel Fokker and Orbis Neo</h1>
         <p class="about__lead">
-          Good choices start with a clear picture of the facts. I map the complexity in your organisation, translate it into an executable plan and help carry it out. We agree up front how we will measure cost and impact.
+          I am Daniel Fokker. Orbis Neo is my independent advisory practice. I start by asking you and the people doing the work what is happening. We then look at what needs to change and what your teams can manage.
         </p>
       </div>
       <figure class="about__portrait">
         <Image
           src={portrait}
           alt="Daniel Fokker"
-          widths={[280, 420, 560]}
+          widths={[280, 420, 560, 840]}
           sizes="(max-width: 767px) 60vw, 420px"
           loading="eager"
         />
@@ -36,19 +36,31 @@ const cases = sortByOrder(inLang(all, "en"));
     </header>
 
     <section class="about__block">
-      <h2>Why my background is relevant right now</h2>
-      <h3>A combination that grew over time</h3>
-      <p>I have twenty-five years of experience in areas where AI is changing how organisations work: IT delivery and software development, IT operations and management, enterprise architecture and IT financial management. My work has also covered organisation design and workforce planning. The combination grew because each step in my career led me to an adjacent challenge.</p>
-      <p>This combination helps leadership teams of mid-market and larger companies right now, because AI affects several domains at once. You need someone who sees how the pieces fit together: how a choice in IT operations ripples through into financial management, how an AI platform in delivery affects HR policy and how architecture decisions made today shape your room to manoeuvre later.</p>
-      <p>Enterprise architecture is the thread running through my work. The discipline looks across domains by design, so I can help one area adapt while keeping an eye on the whole as your organisation changes.</p>
+      <h2>Who I am</h2>
+      <h3>How one field led to another</h3>
+      <p>I have twenty-five years of experience in software development, application management and managed services, enterprise architecture and IT financial management. My work has also covered organisation design and workforce planning. At each stage of my career, the work led me into a related field.</p>
+      <p>A decision about application management can change both the work people do and what it costs. A new platform can change which skills your teams need. An architecture decision you make today can limit your options later.</p>
+      <p>Enterprise architecture is the thread running through my work. It helps me see what a proposed change in one part of your organisation would mean for the rest.</p>
     </section>
 
     <section class="about__block">
       <h2>How I work</h2>
-      <h3>Interim and part-time, always with an endpoint</h3>
-      <p>I work as an independent adviser through Orbis Neo. My preferred way of working is interim or part-time: senior support for an agreed period, with a clear endpoint and a handover to an internal owner.</p>
-      <p>That fits my clients. Leadership teams of mid-market and larger companies want an adviser who understands their situation and structures that hold up after I leave. That is what my work is aimed at.</p>
-      <p>For specific depth or extra capacity, I work with a network of professionals I bring in when needed.</p>
+      <h3>Start by understanding what is really going on</h3>
+      <p>Before we commit to anything, we work out together what is actually happening. We then look at which structures and processes you still need and which you can drop.</p>
+      <p>I take on interim assignments, including part-time roles. We agree when the assignment will end and who in your organisation will take over. We can also meet at agreed intervals to discuss how the changes are working in practice.</p>
+      <p>If an assignment calls for specialist expertise or extra capacity, I draw on a network of professionals.</p>
+    </section>
+
+    <section class="about__block">
+      <h2>What I stand for</h2>
+      <p>These five principles are non-negotiable.</p>
+      <ul class="about__principles">
+        <li><strong>Truth-seeking.</strong> I say what I see, without glossing over it. Together, we separate established facts from differing interpretations. That is why I do not jump straight to a solution.</li>
+        <li><strong>Designing for people.</strong> Structures serve people, not the other way round. Before a new process is introduced, I ask those who will use it what they need to do their work well.</li>
+        <li><strong>Qualitative impact.</strong> Alongside the figures, I ask the people doing the work what has changed in practice.</li>
+        <li><strong>Responsible innovation.</strong> When considering a new technology, I first ask how it might change people's work and the way the organisation is run. I see every design choice as an assumption we can revisit.</li>
+        <li><strong>Craftsmanship over hype.</strong> Before recommending a new tool, I ask what it would improve for the people using it.</li>
+      </ul>
     </section>
 
     <section class="about__block">
@@ -86,7 +98,7 @@ const cases = sortByOrder(inLang(all, "en"));
     <section class="about__block">
       <h2>About the name: Orbis Neo</h2>
       <p>
-        Orbis Neo comes from Latin and literally means ‘new circle’ or ‘new world’. The name fits what I do: helping organisations in the middle of a technological shift make the way they are run workable again. The circle in the logo stands for completeness and coherence: keeping sight of the whole while its parts are in motion.
+        Orbis Neo combines the Latin 'orbis' (circle or world) with the Greek 'neo' (new). The name reflects my work: I help organisations adapt the way they are run as circumstances change. The circle in the logo stands for completeness and coherence: keeping sight of the whole while its parts are in motion.
       </p>
     </section>
 
@@ -235,6 +247,18 @@ const cases = sortByOrder(inLang(all, "en"));
 
   .about__list {
     padding-left: var(--space-5);
+  }
+
+  .about__principles {
+    list-style: none;
+    padding: 0;
+    margin: var(--space-4) 0 0;
+    display: grid;
+    gap: var(--space-4);
+  }
+
+  .about__principles li {
+    margin: 0;
   }
 
   .about__block--cta > h2 {

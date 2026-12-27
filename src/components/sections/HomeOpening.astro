@@ -1,7 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import type { Lang } from "../../i18n/ui";
-import bureau from "../../assets/people/daniel-bureau.png";
+import bureau from "../../assets/people/daniel-bureau-2026.jpg";
 
 interface Props {
   lang: Lang;
@@ -12,11 +12,11 @@ const { lang } = Astro.props;
 const copy = lang === "en"
   ? {
       eyebrow: "For leadership teams of mid-market and larger companies",
-      heading: "Clear decisions on IT and organisational change, with AI as the lever.",
-      lead: "I help you make the right choices and turn them into results: where AI can make your IT and organisation work better, what it costs and which risks come with it. I also support implementation through temporary assignments, including part-time roles, with an agreed scope and endpoint.",
+      heading: "Clear choices in IT and organisational change in a fast-changing world.",
+      lead: "I help you examine what technology, including AI, means for your IT, the way your teams work and your costs. If something needs to change, I work with you to choose a course of action and put it into practice.",
       body: [
-        "AI changes how your organisation hangs together: how software gets built, how IT is run, how you deploy your people and what it all costs. Try to solve that one domain at a time and you miss how a choice in one area plays out in another.",
-        "I have twenty-five years of experience in IT delivery, IT operations, enterprise architecture and IT financial management. My work has also covered organisation design and workforce planning. I use that experience to turn questions about IT, architecture, finance and organisation into clear priorities, accountable owners and an executable plan.",
+        "Technology can change how you build software, how application management and managed services are organised, who does the work and what it costs. If you look at each area separately, you can miss what a decision in one means for another.",
+        "I draw on twenty-five years of experience in IT, as well as my work in organisation design and workforce planning. I bring those perspectives together when we assess your options.",
       ],
       cta: "Request an introductory call (15 min)",
       contactHref: "/contact/",
@@ -24,11 +24,11 @@ const copy = lang === "en"
   : {
       eyebrow: "Voor directies van middelgrote en grote organisaties",
       // Soft hyphen (U+00AD) in "organisatieverandering": the long word may break on narrow screens.
-      heading: "Heldere keuzes over IT en organisatie\u00adverandering, met AI als hefboom.",
-      lead: "Ik help u de juiste keuzes te maken en ze waar te maken: waar AI uw IT en organisatie beter laat werken, wat dat kost en welke risico's erbij horen. Ik ondersteun ook de uitvoering, tijdelijk en zo nodig in deeltijd, met duidelijke afspraken over mijn inzet en het eindpunt.",
+      heading: "Heldere keuzes in IT en organisatie\u00adverandering, in een wereld die snel verandert.",
+      lead: "Samen onderzoeken we wat technologie, waaronder AI, betekent voor uw manier van werken en voor uw kosten. Uw directie bepaalt wat er verandert. Daarna help ik u die keuzes waar te maken.",
       body: [
-        "AI raakt de samenhang van uw organisatie: hoe software wordt gebouwd, hoe IT wordt beheerd, hoe u uw mensen inzet en wat het allemaal kost. Wie dat per domein probeert op te lossen, ziet niet hoe een keuze op het ene terrein doorwerkt op het andere.",
-        "Ik heb vijfentwintig jaar ervaring in softwareontwikkeling, IT-beheer, enterprise-architectuur en financiële sturing van IT. Mijn ervaring omvat ook organisatieontwerp en personeelsplanning. Daarmee vertaal ik vraagstukken over IT, architectuur, financiën en organisatie naar duidelijke prioriteiten, eigenaren en een uitvoerbaar plan.",
+        "Ik kijk hoe software wordt gebouwd en hoe applicatiebeheer en managed services zijn ingericht. Overweegt u een verandering in uw IT of het applicatiebeheer, dan bespreek ik met uw directie de kosten en de gevolgen voor medewerkers.",
+        "Ik breng vijfentwintig jaar ervaring in IT, financiële sturing en organisatieontwerp mee.",
       ],
       cta: "Vraag een kennismaking aan (15 min)",
       contactHref: "/kennismaken/",
@@ -40,7 +40,7 @@ const copy = lang === "en"
     <Image
       src={bureau}
       alt=""
-      widths={[720, 1264]}
+      widths={[720, 1264, 1920, 2594]}
       sizes="(max-width: 1023px) 100vw, min(100vw, 1440px)"
       loading="eager"
       fetchpriority="high"

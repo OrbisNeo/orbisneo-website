@@ -1,27 +1,23 @@
 ---
 translationKey: ai-financial-framework
 order: 3
-title: Financieel kader voor AI
-tagline: Een helder antwoord op de financiële vragen rond AI.
-forWho: CFO, finance director of IT-leider met budgetverantwoordelijkheid
+title: Financieel kader voor technologie en AI
+tagline: Kosten, baten en aannames in beeld voordat u verder investeert.
+forWho: CFO, financieel directeur of IT-leider met budgetverantwoordelijkheid
 duration: Twee tot vier weken, afhankelijk van beschikbare data
-delivery: Kader, financieel model en een plan om het op te nemen in uw bestaande planning- en controlcyclus
+delivery: Een financieel kader met een rekenmodel voor kosten, baten en scenario's, inclusief aannames en beslismomenten. Daarbij krijgt u een plan om het kader in uw plannings- en controlcyclus op te nemen.
 price: Dagtarief, scope vooraf afgesproken
 anchor: financieel-kader
 ---
 
 ### Wanneer heeft u dit nodig?
 
-U wilt weten wat AI werkelijk kost en wanneer een investering verdedigbaar is, voordat u verder opschaalt.
+U staat voor de keuze om verder te investeren, terwijl de verwachte kosten of baten nog onzeker zijn.
 
 ### Wat onderzoeken we?
 
-De kosten van de toepassingen, de verwachte baten, de aannames daaronder en de momenten waarop u bijstuurt of stopt.
-
-### Wat krijgt u in handen?
-
-Een kader en een financieel model met aannames, scenario's en beslismomenten, en een plan om het in te bedden in uw bestaande planning en control.
+We toetsen de aannames achter de geraamde kosten en baten. U bepaalt wanneer u opnieuw beoordeelt of u doorgaat, bijstuurt of stopt.
 
 ### Waar mijn achtergrond meeweegt
 
-IT financial management en TBM, waaronder kostentransparantie met cost-drivers en unit economics bij VodafoneZiggo.
+Bij VodafoneZiggo onderzocht ik met Technology Business Management welke factoren de IT-kosten bepaalden en wat de kosten per eenheid waren.

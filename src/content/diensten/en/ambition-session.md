@@ -1,27 +1,23 @@
 ---
 translationKey: ambition-session
 order: 2
-title: Leadership decision workshop
-tagline: Your leadership team sets its direction for AI in IT and organisation and agrees it in concrete terms.
+title: Leadership direction workshop
+tagline: Decide what to change, what is out of scope and how you will judge proposed investments.
 forWho: Leadership team, two to eight participants
-duration: Preparation plus half a day to a full day
-delivery: Agreed position document on AI in IT and organisation, ready for internal use
+duration: Half a day to a full day for the workshop, plus preparation
+delivery: A written record of what your team decided and what remains open, ready to share internally. You can revise it if circumstances change.
 price: Fixed fee, agreed upfront
 anchor: ambition-session
 ---
 
 ### When do you need this?
 
-Your leadership team holds different views of what AI should mean for your IT and organisation: cost savings, innovation or "something we cannot afford to miss". Until there is a shared choice, initiatives stay disconnected.
+Some members of your leadership team want to invest in technology or AI to cut costs. Others see scope for innovation or worry about falling behind. Until your team agrees on a direction, those initiatives may continue in isolation.
 
-### What do we decide?
+### What does your leadership team decide?
 
-The ambition for AI in IT and organisation, the boundaries (what AI is and is not used for), the investment criteria and who owns it.
-
-### What do you get?
-
-An agreed position document with those decisions, ready for internal use.
+I facilitate the conversation. You decide what you want to achieve in IT and across the organisation, and what falls outside that scope. You set the investment criteria and decide who is responsible for what.
 
 ### Where my background counts
 
-Experience with governance and decision criteria at group level.
+I have worked on governance and decision criteria at group level.

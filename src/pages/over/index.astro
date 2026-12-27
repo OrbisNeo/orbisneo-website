@@ -21,14 +21,14 @@ const cases = sortByOrder(inLang(all, "nl"));
       <div class="about__intro">
         <h1>Over Daniel Fokker en Orbis Neo</h1>
         <p class="about__lead">
-          Goede keuzes beginnen bij een helder beeld van de feiten. Ik breng de complexiteit in uw organisatie in kaart, vertaal die naar een uitvoerbaar plan en help bij de uitvoering. Daarbij spreken we vooraf af hoe we kosten en effect meten.
+          Ik ben Daniel Fokker en werk als zelfstandig adviseur vanuit Orbis Neo. Ik onderzoek met u hoe uw organisatie tijdens een verandering kan blijven functioneren. Ik vraag medewerkers hoe hun werk nu verloopt. Dat helpt me beoordelen wat een verandering van hen vraagt.
         </p>
       </div>
       <figure class="about__portrait">
         <Image
           src={portrait}
           alt="Daniel Fokker"
-          widths={[280, 420, 560]}
+          widths={[280, 420, 560, 840]}
           sizes="(max-width: 767px) 60vw, 420px"
           loading="eager"
         />
@@ -36,19 +36,31 @@ const cases = sortByOrder(inLang(all, "nl"));
     </header>
 
     <section class="about__block">
-      <h2>Waarom mijn achtergrond nu relevant is</h2>
-      <h3>Een combinatie die zo is gegroeid</h3>
-      <p>Ik heb vijfentwintig jaar ervaring in vakgebieden waarin AI nieuwe keuzes vraagt: softwareontwikkeling, IT-beheer, enterprise-architectuur en financiële sturing van IT. Mijn ervaring omvat ook organisatieontwerp en personeelsplanning. Die combinatie is gegroeid doordat elke stap in mijn loopbaan me bij een aangrenzend vraagstuk bracht.</p>
-      <p>Juist die combinatie helpt directies van middelgrote en grote organisaties nu verder, omdat AI meerdere domeinen tegelijk raakt. U heeft dan iemand nodig die de samenhang ziet: hoe een keuze in IT-beheer doorwerkt in uw financiële sturing, hoe een AI-platform in delivery uw HR-beleid raakt en hoe de architectuurkeuzes van nu uw bewegingsruimte later bepalen.</p>
-      <p>Enterprise architecture is de rode draad in mijn werk. Dat vakgebied kijkt per definitie over domeinen heen. Zo kan ik één domein helpen aanpassen en tegelijk de samenhang van het geheel bewaken terwijl uw organisatie verandert.</p>
+      <h2>Wie ik ben</h2>
+      <h3>Hoe mijn vakgebieden samenkwamen</h3>
+      <p>In vijfentwintig jaar heb ik gewerkt aan softwareontwikkeling, applicatiebeheer en managed services, enterprise-architectuur en financiële sturing van IT. Mijn ervaring omvat ook organisatieontwerp en personeelsplanning. Bij elke stap in mijn loopbaan kreeg ik te maken met vragen uit een ander vakgebied.</p>
+      <p>Bij een nieuw platform kijk ik ook naar de personeelsplanning. Zijn de mensen met de benodigde kennis beschikbaar wanneer het platform in gebruik komt?</p>
+      <p>Enterprise-architectuur is de rode draad in mijn werk. Als ik u help een onderdeel te veranderen, kijk ik ook wat dat elders in de organisatie vraagt.</p>
     </section>
 
     <section class="about__block">
       <h2>Hoe ik werk</h2>
-      <h3>Interim en op deeltijdbasis, altijd met een eindpunt</h3>
-      <p>Ik werk als zelfstandig adviseur vanuit Orbis Neo. Mijn voorkeurswerkvorm is interim of op deeltijdbasis: ervaren ondersteuning voor een afgesproken periode, met een helder eindpunt en een overdracht aan een interne eigenaar.</p>
-      <p>Dat past bij mijn doelgroep. Directies van middelgrote en grote organisaties willen een adviseur die hun praktijk kent en concrete structuren die na mijn vertrek standhouden. Daar richt ik mijn werk op.</p>
-      <p>Voor specifieke verdieping of extra capaciteit werk ik samen met een netwerk van professionals dat ik naar behoefte inzet.</p>
+      <h3>Eerst samen uitzoeken wat er speelt</h3>
+      <p>Voordat we iets vastleggen, zoeken we samen uit wat er speelt. Daarna kijken we welke afspraken en processen nog helpen. Zit een afspraak het werk in de weg, dan bespreek ik met u of die kan vervallen.</p>
+      <p>Ik kan tijdelijk een deel van de uitvoering op me nemen, ook in deeltijd. Bij een tijdelijke opdracht spreken we af wanneer ik het werk overdraag en aan wie. Ik kan ook op vaste momenten met uw directie bespreken hoe de verandering in de praktijk uitpakt.</p>
+      <p>Als een opdracht extra expertise of meer mensen vraagt, werk ik samen met professionals uit mijn netwerk.</p>
+    </section>
+
+    <section class="about__block">
+      <h2>Waar ik voor sta</h2>
+      <p>Deze vijf uitgangspunten zijn voor mij niet onderhandelbaar.</p>
+      <ul class="about__principles">
+        <li><strong>Waarheidsvinding.</strong> Ik benoem wat ik zie, zonder het mooier te maken. Ik kijk met u welke feiten vaststaan en waar de interpretaties verschillen. Pas daarna bespreek ik met u mogelijke oplossingen.</li>
+        <li><strong>Ontwerpen voor mensen.</strong> Structuren dienen mensen, niet andersom. Voordat we een proces invoeren, vraag ik de mensen die ermee gaan werken wat zij nodig hebben om hun werk goed te doen.</li>
+        <li><strong>Effect op het werk.</strong> Naast de cijfers vraag ik de betrokkenen wat er in hun dagelijkse werk is veranderd.</li>
+        <li><strong>Verantwoorde innovatie.</strong> Ik sta open voor nieuwe technologie en kijk eerst wat die doet met mensen en met de organisatie. Innovatie is voor mij blijven experimenteren en bijsturen. We benoemen de aannames achter een keuze en spreken af wanneer we ze opnieuw toetsen.</li>
+        <li><strong>Vakmanschap boven hype.</strong> Ik kies wat werkt en bruikbaar blijft. Een nieuw label of een nieuwe tool maakt iets nog niet beter.</li>
+      </ul>
     </section>
 
     <section class="about__block">
@@ -86,7 +98,7 @@ const cases = sortByOrder(inLang(all, "nl"));
     <section class="about__block">
       <h2>Over Orbis Neo</h2>
       <p>
-        Orbis Neo komt uit het Latijn en betekent letterlijk ‘nieuwe cirkel’ of ‘nieuwe wereld’. De naam past bij wat ik doe: organisaties die midden in een technologische verschuiving zitten helpen om hun besturing opnieuw werkbaar in te richten. De cirkel in het logo staat voor compleetheid en samenhang: het geheel overzien terwijl de onderdelen in beweging zijn.
+        Orbis Neo combineert het Latijnse 'orbis' (cirkel of wereld) met het Griekse 'neo' (nieuw). De naam past bij mijn werk: ik help directies bepalen hoe ze hun organisatie tijdens een verandering kunnen blijven besturen. De cirkel in het logo staat voor compleetheid en samenhang: het geheel overzien terwijl de onderdelen in beweging zijn.
       </p>
     </section>
 
@@ -235,6 +247,18 @@ const cases = sortByOrder(inLang(all, "nl"));
 
   .about__list {
     padding-left: var(--space-5);
+  }
+
+  .about__principles {
+    list-style: none;
+    padding: 0;
+    margin: var(--space-4) 0 0;
+    display: grid;
+    gap: var(--space-4);
+  }
+
+  .about__principles li {
+    margin: 0;
   }
 
   .about__block--cta > h2 {
