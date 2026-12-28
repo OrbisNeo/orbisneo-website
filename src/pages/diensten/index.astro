@@ -11,14 +11,14 @@ const services = sortByOrder(inLang(all, "nl"));
 
 <BaseLayout
   title="IT en organisatieverandering met AI | Orbis Neo"
-  description="Vier diensten voor directies en IT-leiders: Directiescan, Ambitie- en positiesessie, Financieel kader voor AI en Interim-ondersteuning."
+  description="Vijf diensten voor directies: eerste verkenning, koerssessie, financieel kader, vaste gesprekspartner voor de directie en interim-ondersteuning."
   lang="nl"
 >
   <PageBackdrop />
   <section class="services-intro container">
-    <h1>Vier diensten, elk met een duidelijke uitkomst.</h1>
+    <h1>Mijn bijdrage in een wereld die snel verandert</h1>
     <p class="services-intro__lead">
-      Elke dienst heeft een helder resultaat, een vaste vorm en een zichtbaar eindpunt.
+      In de verkenning zoeken we uit welk besluit nodig is. Is het vraagstuk al duidelijk, dan bespreekt uw directie in de koerssessie welke richting zij wil kiezen. Wilt u beoordelen of verder investeren verantwoord is, dan kijken we naar de verwachte kosten en baten. Tijdens de uitvoering kan ik uw vaste gesprekspartner zijn of tijdelijk zelf werk op me nemen.
     </p>
     <nav class="services-intro__toc" aria-label="Op deze pagina">
       <ol>
@@ -37,7 +37,7 @@ const services = sortByOrder(inLang(all, "nl"));
   {services.map((s, i) => <ServiceDetail service={s} index={i} lang="nl" />)}
 
   <section class="services-closing container">
-    <p>Weet u nog niet welke dienst past? Begin dan met de directiescan.</p>
+    <p>Twijfelt u welke dienst past? Vraag dan een kennismaking aan.</p>
     <a href="/kennismaken/" class="btn btn--secondary">Vraag een kennismaking aan</a>
   </section>
 </BaseLayout>

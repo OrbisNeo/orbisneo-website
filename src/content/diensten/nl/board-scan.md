@@ -1,27 +1,22 @@
 ---
 translationKey: board-scan
 order: 1
-title: Directiescan
-tagline: In korte tijd weet u waar u staat.
+title: Eerste verkenning
+tagline: Ik verken uw situatie en geef een eerste advies over een passend vervolg.
 forWho: CEO, CFO, CIO of directie
 duration: Drie tot vijf dagen inzet
-delivery: Directiegesprek plus beknopt prioriteitenmemo
-price: Vaste prijs, vooraf afgesproken
+delivery: Een directiegesprek en een kort memo over het besluit dat voorligt. Ik noteer waarover betrokkenen het eens zijn, waar hun oordeel verschilt en welke informatie nog ontbreekt.
 anchor: directiescan
 ---
 
 ### Wanneer heeft u dit nodig?
 
-Er lopen AI-initiatieven of ze staan op de planning, maar het overzicht ontbreekt. Wat levert het op, wie is eigenaar en waar begint u?
+Er verandert veel tegelijk, bijvoorbeeld door AI, en het overzicht ontbreekt. Of er lopen al initiatieven, maar het is onduidelijk welk besluit uw directie moet nemen.
 
-### Wat onderzoeken we?
+### Wat doen we?
 
-Ik breng de lopende en geplande initiatieven in kaart, met de gevolgen voor IT, mensen en kosten. Ik kijk waar eigenaarschap of informatie ontbreekt.
-
-### Wat krijgt u in handen?
-
-Een directiegesprek en een beknopt prioriteitenmemo, met waar u staat, de prioriteiten, de informatie die nog ontbreekt en de besluiten die als volgende stap nodig zijn.
+Met u en uw medewerkers bekijk ik welke initiatieven lopen of op stapel staan. We bespreken wat ze betekenen voor IT, mensen en kosten. We gaan na welke informatie ontbreekt en waar de verantwoordelijkheid onduidelijk is. Ik kijk welke structuren of processen het werk in de weg zitten.
 
 ### Waar mijn achtergrond meeweegt
 
-Enterprise architecture, omdat die per definitie over domeinen heen kijkt.
+Vanuit de enterprise-architectuur kijk ik hoe keuzes over toepassingen doorwerken in het werk en de kosten.

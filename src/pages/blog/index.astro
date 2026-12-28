@@ -17,7 +17,8 @@ const [latest, ...rest] = posts;
   <section class="blog-overview container">
     <header class="blog-overview__header">
       <h1>Blog</h1>
-      <p class="blog-overview__subtitle">Insights on organisation, strategy & AI.</p>
+      <p class="blog-overview__subtitle">How I look at change and technology in organisations</p>
+      <p class="blog-overview__note">In the articles below I share my view on a range of topics.</p>
     </header>
 
     {latest && (
@@ -40,6 +41,11 @@ const [latest, ...rest] = posts;
 
   .blog-overview__subtitle {
     font-size: var(--fs-lead);
+    color: var(--color-text-soft);
+    margin: var(--space-2) 0 0;
+  }
+
+  .blog-overview__note {
     color: var(--color-text-soft);
     margin: var(--space-2) 0 0;
   }

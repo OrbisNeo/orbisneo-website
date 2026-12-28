@@ -11,14 +11,14 @@ const services = sortByOrder(inLang(all, "en"));
 
 <BaseLayout
   title="IT and organisational change with AI | Orbis Neo"
-  description="Four services for executive teams and IT leaders: Leadership review, Leadership decision workshop, AI financial framework and Interim leadership support."
+  description="Five services for leadership teams: initial review, leadership direction workshop, technology and AI financial framework, sounding board and interim support."
   lang="en"
 >
   <PageBackdrop />
   <section class="services-intro container">
-    <h1>Four services, each with a clear outcome.</h1>
+    <h1>My contribution in a fast-changing world</h1>
     <p class="services-intro__lead">
-      Each service has a clear outcome, a fixed shape and a visible endpoint.
+      If it is unclear what needs to be decided, we start with an initial review. If the issue is already clear, a leadership direction workshop helps your team choose a course, or the financial framework helps you assess an investment. Once the work is under way, I can act as a sounding board if you lead it yourself, or lead it for an agreed period.
     </p>
     <nav class="services-intro__toc" aria-label="On this page">
       <ol>
@@ -37,7 +37,7 @@ const services = sortByOrder(inLang(all, "en"));
   {services.map((s, i) => <ServiceDetail service={s} index={i} lang="en" />)}
 
   <section class="services-closing container">
-    <p>Not sure which one fits? Start with the leadership review.</p>
+    <p>If you are unsure where to start, request an introductory call.</p>
     <a href="/contact/" class="btn btn--secondary">Request an introductory call</a>
   </section>
 </BaseLayout>

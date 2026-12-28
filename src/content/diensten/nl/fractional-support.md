@@ -1,27 +1,23 @@
 ---
 translationKey: fractional-support
-order: 4
+order: 5
 title: Interim-ondersteuning
-tagline: Senior ondersteuning om gemaakte keuzes uit te voeren, voor een afgesproken periode en met een helder eindpunt.
-forWho: Directie of leidinggevend team dat tijdelijk senior capaciteit nodig heeft voor de uitvoering, zonder vaste aanstelling
-duration: Eén tot vier dagen per week, voor een kortere of langere periode
-delivery: Vast ritme, directe toegang, periodieke rapportage aan de directie
-price: Dagtarief, op basis van ingezet aantal dagen per week
+tagline: Ik neem tijdelijk een deel van de uitvoering op me.
+forWho: Directies en managementteams
+duration: Eén tot vier dagen per week
+durationLabel: Inzet
+delivery: Ik voer het afgesproken werk uit, rapporteer aan uw directie en draag het werk aan het einde over aan een interne eigenaar.
 anchor: interim-ondersteuning
 ---
 
 ### Wanneer heeft u dit nodig?
 
-De richting is gekozen, maar u mist tijdelijk de senior capaciteit om het te organiseren en uit te voeren. Een vaste aanstelling past niet.
+De richting is gekozen. U wilt een deel van de uitvoering tijdelijk uit handen geven zonder iemand in vaste dienst te nemen.
 
 ### Wat doen we?
 
-We spreken een opdracht af met concrete opleveringen, een vast ritme en een eindpunt. Ik werk in uw organisatie aan de uitvoering en draag daarna over aan een interne eigenaar.
-
-### Wat krijgt u in handen?
-
-Een vast ritme, directe toegang, periodieke rapportage aan de directie en bij het einde een overdracht aan een interne eigenaar.
+We spreken af welk werk ik op me neem en wanneer het af moet zijn. Tijdens de opdracht bespreek ik met uw directie welke afspraken bijstelling vragen.
 
 ### Waar mijn achtergrond meeweegt
 
-IT-delivery, IT-beheer en integratieprogramma's.
+Ik heb ervaring met de uitvoering van IT- en integratieprogramma's en met applicatiebeheer en managed services.

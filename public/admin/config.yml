@@ -145,7 +145,6 @@ collections:
       - { name: forWho, label: "Voor wie", widget: string, i18n: true }
       - { name: duration, label: Duur, widget: string, i18n: true }
       - { name: delivery, label: Oplevering, widget: string, i18n: true }
-      - { name: price, label: "Prijs (tekst, geen bedrag)", widget: string, i18n: true }
       - { name: anchor, label: Anker, widget: string, i18n: true }
       - { name: body, label: "Volledige tekst", widget: markdown, required: false, i18n: true }
 

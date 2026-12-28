@@ -1,27 +1,22 @@
 ---
 translationKey: ai-financial-framework
 order: 3
-title: AI financial framework
-tagline: A clear answer to the financial questions around AI.
+title: Technology and AI financial framework
+tagline: Review the costs, expected benefits and assumptions before you invest further.
 forWho: CFO, finance director, or IT leader with budget responsibility
 duration: Two to four weeks, depending on available data
-delivery: Framework, financial model and a plan for integrating it into existing management processes
-price: Day rate, scope agreed upfront
+delivery: A framework and financial model covering assumptions, scenarios and review points. I include a plan for using both in your existing financial planning and review process.
 anchor: ai-financial-framework
 ---
 
 ### When do you need this?
 
-You want to know what AI really costs, and when an investment is defensible, before you scale further.
+You are deciding whether to commit more money, but the case for doing so depends on assumptions you have yet to test.
 
 ### What do we look at?
 
-The cost of the applications, the expected benefits, the assumptions behind them and the points where you adjust or stop.
-
-### What do you get?
-
-A framework and financial model with assumptions, scenarios and decision points, plus a plan to embed it in your existing planning and control cycle.
+We compare scenarios to see which changes in costs or expected benefits would alter your decision. You decide when to review the investment and whether to continue, change course or stop.
 
 ### Where my background counts
 
-IT financial management and TBM, including cost transparency through cost drivers and unit economics at VodafoneZiggo.
+At VodafoneZiggo, I used Technology Business Management to analyse IT cost drivers and unit economics.

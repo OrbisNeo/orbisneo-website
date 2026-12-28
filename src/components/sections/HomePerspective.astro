@@ -18,13 +18,15 @@ const posts = inLang(all, lang)
 const copy = lang === "en"
   ? {
       heading: "Perspective",
-      subtitle: "How I look at AI in organisations",
+      subtitle: "How I look at change and technology in organisations",
+      note: "In the articles below I share my view on a range of topics.",
       more: "All articles",
       moreHref: "/blog/",
     }
   : {
       heading: "Visie",
-      subtitle: "Hoe ik naar AI in organisaties kijk",
+      subtitle: "Hoe ik naar verandering en technologie in organisaties kijk",
+      note: "In de artikelen hieronder geef ik mijn visie op uiteenlopende onderwerpen.",
       more: "Alle artikelen",
       moreHref: "/blog/overzicht/",
     };
@@ -35,6 +37,7 @@ const copy = lang === "en"
     <header class="perspective__header">
       <h2 id="perspective-heading">{copy.heading}</h2>
       <p class="perspective__subtitle">{copy.subtitle}</p>
+      <p class="perspective__note">{copy.note}</p>
     </header>
 
     <div class="perspective__grid" data-reveal>
@@ -60,6 +63,11 @@ const copy = lang === "en"
 
   .perspective__subtitle {
     font-size: var(--fs-lead);
+    color: var(--color-text-soft);
+    margin: var(--space-2) 0 0;
+  }
+
+  .perspective__note {
     color: var(--color-text-soft);
     margin: var(--space-2) 0 0;
   }

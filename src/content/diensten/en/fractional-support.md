@@ -1,27 +1,22 @@
 ---
 translationKey: fractional-support
-order: 4
+order: 5
 title: Interim leadership support
-tagline: Senior support to carry decisions through, for an agreed period and with a clear endpoint.
-forWho: Leadership team that needs senior capacity for delivery for a set period, without a permanent hire
-duration: One to four days a week, for a shorter or longer period
-delivery: Fixed rhythm, direct access, periodic reporting to the leadership team
-price: Day rate, with weekly commitment agreed upfront
+tagline: I lead the work for an agreed period. We plan the handover from the start.
+forWho: Leadership teams that need someone senior to lead the work without making a permanent hire
+duration: For an agreed period, one to four days a week
+delivery: I lead the work, report regularly to your leadership team and hand over to an agreed successor within your organisation.
 anchor: fractional-support
 ---
 
 ### When do you need this?
 
-The direction is set, but you temporarily lack the senior capacity to organise and deliver it, and a permanent hire does not fit.
+You have agreed what needs to change and need someone to lead the work until an internal successor is ready to take over.
 
 ### What do we do?
 
-We agree an assignment with concrete deliverables, a fixed rhythm and an endpoint. I work inside your organisation on delivery and then hand over to an internal owner.
-
-### What do you get?
-
-A fixed rhythm, direct access, periodic reporting to the leadership team, and at the end a handover to an internal owner.
+We agree what I will deliver and by when. I lead the work and check whether the changes fit the way your teams operate.
 
 ### Where my background counts
 
-IT delivery, IT operations and integration programmes.
+My experience includes IT delivery and integration programmes as well as application management and managed services.

@@ -1,27 +1,22 @@
 ---
 translationKey: board-scan
 order: 1
-title: Leadership review
-tagline: In a short time, you'll know where you stand.
+title: Initial review
+tagline: Clarify what you need to decide and what information is missing.
 forWho: CEO, CFO, CIO or leadership team
 duration: Three to five days of my time
-delivery: Leadership conversation plus concise priorities memo
-price: Fixed fee, agreed upfront
+delivery: I discuss the findings with you and summarise them in a short memo. The memo records where the people involved agree, where their views differ and what you still need to know before the next decision.
 anchor: board-scan
 ---
 
 ### When do you need this?
 
-AI initiatives are running or planned, but there is no clear overall picture. What do they deliver, who owns them and where should you start?
+Several initiatives are under way, but your teams have not yet compared what each one means for staffing, IT or costs.
 
 ### What do we look at?
 
-I map current and planned initiatives and their effect on IT, people and cost, and where ownership or information is missing.
-
-### What do you get?
-
-A leadership conversation and a concise priorities memo: where you stand, the priorities, what information is still missing and which decisions come next.
+I work with you and your colleagues to map current and planned initiatives and their implications for IT, staff and costs. We identify what information is missing and where it is unclear who is responsible. I also look for structures and processes that no longer fit.
 
 ### Where my background counts
 
-Enterprise architecture, because it looks across domains by design.
+My background in enterprise architecture helps me see where a decision in one area affects another.
