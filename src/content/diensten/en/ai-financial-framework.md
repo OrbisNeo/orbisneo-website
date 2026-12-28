@@ -6,7 +6,6 @@ tagline: Review the costs, expected benefits and assumptions before you invest f
 forWho: CFO, finance director, or IT leader with budget responsibility
 duration: Two to four weeks, depending on available data
 delivery: A framework and financial model covering assumptions, scenarios and review points. I include a plan for using both in your existing financial planning and review process.
-price: Day rate, scope agreed upfront
 anchor: ai-financial-framework
 ---
 

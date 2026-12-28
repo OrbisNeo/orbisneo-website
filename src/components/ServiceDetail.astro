@@ -10,8 +10,8 @@ interface Props {
 
 const { service, index, lang } = Astro.props;
 const labels = lang === "en"
-  ? { forWho: "Who this is for", duration: "Duration", delivery: "What you get", price: "Pricing" }
-  : { forWho: "Voor wie", duration: "Duur", delivery: "Oplevering", price: "Tariefafspraak" };
+  ? { forWho: "Who this is for", duration: "Duration", delivery: "What you get" }
+  : { forWho: "Voor wie", duration: "Duur", delivery: "Oplevering" };
 const { Content } = await render(service);
 ---
 
@@ -25,7 +25,6 @@ const { Content } = await render(service);
         <div><dt>{labels.forWho}</dt><dd>{service.data.forWho}</dd></div>
         <div><dt>{service.data.durationLabel ?? labels.duration}</dt><dd>{service.data.duration}</dd></div>
         <div><dt>{labels.delivery}</dt><dd>{service.data.delivery}</dd></div>
-        {service.data.price && <div><dt>{labels.price}</dt><dd>{service.data.price}</dd></div>}
       </dl>
       <div class="service-detail__text"><Content /></div>
     </div>

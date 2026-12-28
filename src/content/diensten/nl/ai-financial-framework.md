@@ -6,7 +6,6 @@ tagline: Kosten, baten en aannames in beeld voordat u verder investeert.
 forWho: CFO, financieel directeur of IT-leider met budgetverantwoordelijkheid
 duration: Twee tot vier weken, afhankelijk van beschikbare data
 delivery: Een financieel kader met een rekenmodel voor kosten, baten en scenario's, inclusief aannames en beslismomenten. Daarbij krijgt u een plan om het kader in uw plannings- en controlcyclus op te nemen.
-price: Dagtarief, scope vooraf afgesproken
 anchor: financieel-kader
 ---
 

@@ -7,7 +7,6 @@ forWho: Directies en managementteams
 duration: Eén tot vier dagen per week
 durationLabel: Inzet
 delivery: Ik voer het afgesproken werk uit, rapporteer aan uw directie en draag het werk aan het einde over aan een interne eigenaar.
-price: Dagtarief, op basis van ingezet aantal dagen per week
 anchor: interim-ondersteuning
 ---
 

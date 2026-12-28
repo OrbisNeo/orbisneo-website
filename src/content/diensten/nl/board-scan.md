@@ -1,12 +1,11 @@
 ---
 translationKey: board-scan
 order: 1
-title: Verkenning van het vraagstuk
-tagline: Samen uitzoeken welk besluit uw directie moet nemen.
+title: Eerste verkenning
+tagline: Ik verken uw situatie en geef een eerste advies over een passend vervolg.
 forWho: CEO, CFO, CIO of directie
 duration: Drie tot vijf dagen inzet
 delivery: Een directiegesprek en een kort memo over het besluit dat voorligt. Ik noteer waarover betrokkenen het eens zijn, waar hun oordeel verschilt en welke informatie nog ontbreekt.
-price: Vaste prijs, vooraf afgesproken
 anchor: directiescan
 ---
 

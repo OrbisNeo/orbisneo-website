@@ -6,7 +6,6 @@ tagline: Clarify what you need to decide and what information is missing.
 forWho: CEO, CFO, CIO or leadership team
 duration: Three to five days of my time
 delivery: I discuss the findings with you and summarise them in a short memo. The memo records where the people involved agree, where their views differ and what you still need to know before the next decision.
-price: Fixed fee, agreed upfront
 anchor: board-scan
 ---
 

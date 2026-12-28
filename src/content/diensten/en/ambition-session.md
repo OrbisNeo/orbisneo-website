@@ -6,7 +6,6 @@ tagline: Decide what to change, what is out of scope and how you will judge prop
 forWho: Leadership team, two to eight participants
 duration: Half a day to a full day for the workshop, plus preparation
 delivery: A written record of what your team decided and what remains open, ready to share internally. You can revise it if circumstances change.
-price: Fixed fee, agreed upfront
 anchor: ambition-session
 ---
 

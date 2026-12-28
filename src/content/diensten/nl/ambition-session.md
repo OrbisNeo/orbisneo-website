@@ -6,7 +6,6 @@ tagline: Ik begeleid het gesprek over de koers voor IT en organisatie.
 forWho: Directieteam, twee tot acht deelnemers
 duration: Voorbereiding en een sessie van een halve tot een hele dag
 delivery: Een overzicht van de besluiten van uw directie en de punten die nog openstaan.
-price: Vaste prijs, vooraf afgesproken
 anchor: ambitiesessie
 ---
 

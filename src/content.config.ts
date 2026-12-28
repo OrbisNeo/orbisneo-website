@@ -66,8 +66,6 @@ const diensten = defineCollection({
     // Optioneel label voor het duurveld, bijvoorbeeld "Inzet" bij interim-ondersteuning.
     durationLabel: z.string().optional(),
     delivery: z.string(),
-    // Tariefregel is optioneel: de nieuwe dienst heeft nog geen tariefafspraak.
-    price: z.string().optional(),
     anchor: z.string(),
   }),
 });

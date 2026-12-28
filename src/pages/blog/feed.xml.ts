@@ -9,7 +9,7 @@ export async function GET(context: APIContext) {
 
   return rss({
     title: "Orbis Neo Blog",
-    description: "Insights on organisation, strategy and AI.",
+    description: "How I look at change and technology in organisations",
     site: context.site ?? "https://www.orbisneoconsulting.com",
     items: posts.map((p) => ({
       title: p.data.title,

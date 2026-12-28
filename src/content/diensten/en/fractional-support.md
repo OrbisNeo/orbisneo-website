@@ -6,7 +6,6 @@ tagline: I lead the work for an agreed period. We plan the handover from the sta
 forWho: Leadership teams that need someone senior to lead the work without making a permanent hire
 duration: For an agreed period, one to four days a week
 delivery: I lead the work, report regularly to your leadership team and hand over to an agreed successor within your organisation.
-price: Day rate, with weekly commitment agreed upfront
 anchor: fractional-support
 ---
 
